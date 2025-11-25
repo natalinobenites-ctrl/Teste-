@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Sara</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #000000, #ff7aa8);
+            font-family: "Georgia", serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Título estilo letreiro */
+        .titulo {
+            font-size: 45px;
+            font-weight: bold;
+            color: #ff99c8;
+            margin-top: 40px;
+            text-align: center;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            animation: aparecerTitulo 2s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes aparecerTitulo {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Caixa da carta */
+        .carta-container {
+            margin-top: 40px;
+            width: 80%;
+            max-width: 650px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+            opacity: 0;
+            transform: scale(0.95);
+            animation: abrirCarta 1.6s ease forwards;
+        }
+
+        @keyframes abrirCarta {
+            0% { opacity: 0; transform: translateY(30px) scale(0.95); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .texto-carta {
+            font-size: 20px;
+            color: #444;
+            line-height: 1.6;
+            white-space: pre-line;
+        }
+
+        /* Botão para próxima página */
+        .botao-next {
+            margin-top: 40px;
+            padding: 18px 35px;
+            font-size: 22px;
+            font-weight: bold;
+            background: #ff4f89;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+            transition: 0.2s;
+        }
+
+        .botao-next:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="titulo">✦ COM AMOR E CARINHO, PARA SARA ✦</div>
+
+    <div class="carta-container">
+        <div class="texto-carta">
+Meu amor ❤️
+
+Às vezes eu paro pra pensar em tudo que a gente vive e, sinceramente, eu só consigo agradecer por ter você na minha vida. ✨
+Você é a pessoa mais incrível que já passou pelo meu caminho: carinhosa, inteligente, parceira, engraçada, cheia de luz… você muda o meu dia só de existir. 💖
+
+Eu sei que tenho meus defeitos. Sou teimoso, inseguro, às vezes complicado demais… mas tudo que faço é com o coração. E eu quero ser melhor por nós dois. 🌹
+
+Quando eu penso no futuro, é você que aparece na cena.
+Eu e você construindo tudo juntos. 🏠💍
+
+Com todo o meu carinho, respeito e amor. 💌💕
+
+— Natalino Benites Monteiro (seu grude) ❤️
+        </div>
+    </div>
+
+    <!-- BOTÃO PARA A SEGUNDA PÁGINA -->
+    <a href="carta.html">
+        <button class="botao-next">➡️ Ir para a próxima página</button>
+    </a>
+
+</body>
+</html>

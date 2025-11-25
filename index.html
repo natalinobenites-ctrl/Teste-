@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta para Sara</title>
+
+    <style>
+        /* Corpo da página */
+        body {
+            margin: 0;
+            padding: 0;
+            background: #fff5f7;
+            font-family: "Georgia", "Palatino Linotype", Palatino, serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Título estilo letreiro com brilho */
+        .titulo {
+            font-size: 42px;
+            font-weight: bold;
+            color: #d6336c;
+            margin-top: 40px;
+            text-align: center;
+            letter-spacing: 2px;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.2);
+            position: relative;
+            display: inline-block;
+            animation: brilhar 2s infinite alternate;
+        }
+
+        @keyframes brilhar {
+            from { text-shadow: 0 3px 6px rgba(0,0,0,0.2), 0 0 10px rgba(214,51,108,0.4); }
+            to { text-shadow: 0 3px 6px rgba(0,0,0,0.2), 0 0 25px rgba(214,51,108,0.6); }
+        }
+
+        /* Caixa da carta com animação suave */
+        .carta-container {
+            margin-top: 40px;
+            width: 80%;
+            max-width: 600px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 2px solid rgba(214, 51, 108, 0.3);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15), inset 0 0 10px rgba(255,182,193,0.1);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: aparecer 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Texto da carta */
+        .texto-carta {
+            font-size: 20px;
+            color: #444;
+            line-height: 1.8;
+            white-space: pre-line;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="titulo">✦ COM AMOR E CARINHO, PARA SARA ✦</div>
+
+    <div class="carta-container">
+        <div class="texto-carta">
+“Sara,
+Antes de tudo, respira. Porque essa cartinha aqui é pra fazer teu coração sorrir.
+
+Eu fiz esse cantinho só pra ti, pra guardar nossas lembranças, nossas risadas e esse jeitinho que só tu tem de bagunçar meu mundo de um jeito bom.
+
+Eu não preciso de muita coisa…
+Só de você aqui, lendo isso com calma, entendendo que tudo foi feito de verdade, com intenção, com afeto, com cuidado.
+
+É simples, mas é sincero. Igual ao que eu sinto.
+
+Então abre essa carta devagar,
+porque cada detalhe foi feito pra você.”
+        </div>
+    </div>
+
+</body>
+</html>
